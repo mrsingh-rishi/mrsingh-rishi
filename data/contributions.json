@@ -1,17 +1,17 @@
 {
   "username": "mrsingh-rishi",
-  "generated_at": "2026-11-28T11:55:24Z",
+  "generated_at": "2026-11-29T12:05:25Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 2538,
-  "active_days": 200,
-  "avg_per_active_day": 12.7,
+  "total_contributions": 2670,
+  "active_days": 197,
+  "avg_per_active_day": 13.6,
   "current_streak": {
-    "length": 1,
+    "length": 3,
     "start": "2026-11-27",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 40,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 44
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 893
+      "total": 1069
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 3
-    },
-    {
-      "date": "2025-11-26",
-      "count": 20
-    },
-    {
-      "date": "2025-11-27",
-      "count": 11
-    },
-    {
-      "date": "2025-11-28",
-      "count": 5
-    },
-    {
-      "date": "2025-11-29",
-      "count": 5
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1555,11 +1527,15 @@
     },
     {
       "date": "2026-11-27",
-      "count": 4
+      "count": 1
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 15
+    },
+    {
+      "date": "2026-11-29",
+      "count": 164
     }
   ]
 }
